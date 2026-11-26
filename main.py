@@ -16,7 +16,7 @@ in the source so the program's output is identical on every run.
 
 import os
 
-LINE = "I named my dog Five Miles so I can tell people I walk Five Miles every day."
+LINE = "I named my dog Five Miles so I can finally brag that I walk five miles every single day."
 
 OUTPUT_PATH = "/output/entry.txt"
 
